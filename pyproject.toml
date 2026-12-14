@@ -1,0 +1,4 @@
+[project]
+name = "vigax"
+version = "0.1.0"
+description = "vigax: compact http utility for gzip ratio (python)"
